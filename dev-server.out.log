@@ -1,0 +1,19 @@
+
+> dev
+> vite dev --host 127.0.0.1 --port 5173
+
+[2m12:35:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v7.3.2[39m  [2mready in [0m[1m1851[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[vite] connected.
+[2m13:40:40[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/data/landingContent.ts[22m
+[vite] program reload
+[2m13:40:48[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/lib/landingStore.ts[22m
+[2m13:41:35[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/components/landing/LandingPage.tsx[22m
+[2m13:41:41[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/components/landing/LandingPage.tsx[22m
+[2m13:41:54[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/components/landing/LandingPage.tsx[22m
+[2m13:42:01[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/components/landing/LandingPage.tsx[22m
+[2m13:42:12[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/components/landing/LandingPage.tsx[22m
+[2m13:42:20[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2msrc/pages-imported/pediatria-pratica.css[22m

@@ -1,0 +1,35 @@
+
+ ⛅️ wrangler 4.85.0
+───────────────────
+Attaching additional modules:
+┌───────────────────────────────────────────────────────┬──────┬────────────┐
+│ Name                                                  │ Type │ Size       │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/admin-CGSfiaDp.js                              │ esm  │ 32.22 KiB  │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/authStore-CriCfLMH.js                          │ esm  │ 0.67 KiB   │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/index-B1lgG_lo.js                              │ esm  │ 29.13 KiB  │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/landingStore-biOnyf6e.js                       │ esm  │ 12.89 KiB  │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/login-BjZslTVv.js                              │ esm  │ 2.48 KiB   │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/router-BVd3ROwe.js                             │ esm  │ 108.16 KiB │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/start-HYkvq4Ni.js                              │ esm  │ 0.06 KiB   │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/worker-entry-DgVECpB7.js                       │ esm  │ 714.86 KiB │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/_tanstack-start-manifest_v-D-O5ppEX.js         │ esm  │ 1.40 KiB   │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ assets/__23tanstack-start-plugin-adapters-Cwee5PKy.js │ esm  │ 0.13 KiB   │
+├───────────────────────────────────────────────────────┼──────┼────────────┤
+│ Total (10 modules)                                    │      │ 902.01 KiB │
+└───────────────────────────────────────────────────────┴──────┴────────────┘
+⎔ Starting local server...
+*** std::terminate() called with no exception
+
+[32mIf you think this is a bug then please create an issue at https://github.com/cloudflare/workers-sdk/issues/new/choose[0m
+? Would you like to report this error to Cloudflare? Wrangler's output and the error details will be shared with the Wrangler team to help us diagnose and fix the issue.
+🤖 Using fallback value in non-interactive context: no
